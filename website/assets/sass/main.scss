@@ -3492,7 +3492,7 @@ body.drawer-open {
   padding: $spacing-md;
   border-radius: $radius-lg;
   background: $white;
-  border: 1px solid $gray-200;
+  border: $border-thin solid $primary-100;
 }
 
 .us-tags {
@@ -3524,7 +3524,7 @@ body.drawer-open {
   &--eau {
     background: $lightGray;
     color: $darkGrey;
-    border: 1px solid $gray-200;
+    border: $border-thin solid $primary-100;
   }
 }
 
@@ -3542,18 +3542,16 @@ body.drawer-open {
 }
 
 .us-card-block {
-  padding: $spacing-sm;
-  border-radius: $radius-lg;
-  border-left: 4px solid $gray-200;
+  display: grid;
+  gap: $spacing-xs;
+  padding-top: $spacing-sm;
+  border-top: $border-thin solid $primary-100;
 
   &--iarbre {
+    padding: $spacing-sm;
+    border-top: 0;
+    border-radius: $radius-lg;
     background: $primary-50;
-    border-left-color: $primary;
-  }
-
-  &--access {
-    background: $gold-50;
-    border-left-color: $gold-500;
   }
 }
 
@@ -3561,19 +3559,7 @@ body.drawer-open {
   font-size: $font-sm;
   font-weight: 700;
   color: $darkGrey;
-  margin: 0 0 $spacing-xs;
-
-  .us-card-block--iarbre &,
-  .us-card-block--access & {
-    font-size: $font-xs;
-    text-transform: uppercase;
-    letter-spacing: 0.05em;
-    color: $primary-800;
-  }
-
-  .us-card-block--access & {
-    color: $gold-900;
-  }
+  margin: 0;
 }
 
 .us-card-block-text {
@@ -3613,12 +3599,19 @@ body.drawer-open {
   color: $primary;
 }
 
+.us-intro {
+  .vg-section-title,
+  .vg-section-text {
+    max-width: none;
+  }
+}
+
 .us-intro-picto {
   display: block;
   width: 100%;
-  max-width: 760px;
+  max-width: 600px;
   height: auto;
-  margin-top: $spacing-lg;
+  margin: $spacing-lg auto 0;
   border-radius: $radius-lg;
 }
 

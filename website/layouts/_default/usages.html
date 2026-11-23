@@ -23,11 +23,11 @@
     </div>
   </section>
 
-  <section class="vg-section vg-section--tinted">
+  <section class="vg-section vg-section--tinted us-intro">
     <div class="vg-container">
       <h2 class="vg-section-title">{{ $p.intro.title }}</h2>
       <p class="vg-section-text">{{ $page.RenderString $p.intro.text }}</p>
-      {{ partial "picto.html" (dict "img" ($page.Resources.Get $p.intro.picto) "width" 760 "class" "us-intro-picto") }}
+      {{ partial "picto.html" (dict "img" ($page.Resources.Get $p.intro.picto) "width" 600 "class" "us-intro-picto") }}
     </div>
   </section>
 

@@ -1,7 +1,8 @@
 {{ $slugs := dict "Végétation" "vegetation" "Chaleur" "chaleur" "Eau" "eau" }}
 {{ $provided := where (slice
   (dict "label" "Donnée" "value" .data)
-  (dict "label" "Accompagnement" "value" .support)) "value" "!=" nil
+  (dict "label" "Accompagnement" "value" .support)
+  (dict "label" "Accès" "value" .access)) "value" "!=" nil
 }}
 <article class="us-card">
   {{ with .themes }}
@@ -15,16 +16,10 @@
   <p class="us-card-problem">{{ .problem }}</p>
   {{ with $provided }}
   <div class="us-card-block us-card-block--iarbre">
-    <p class="us-card-block-title">Ce que fournit IA·rbre</p>
+    <p class="vg-eyebrow">Ce que fournit IA·rbre</p>
     <dl class="us-card-facts">
       {{ range . }}<div><dt>{{ .label }}</dt><dd>{{ .value }}</dd></div>{{ end }}
     </dl>
-  </div>
-  {{ end }}
-  {{ with .access }}
-  <div class="us-card-block us-card-block--access">
-    <p class="us-card-block-title">Accès</p>
-    <p class="us-card-block-text">{{ . }}</p>
   </div>
   {{ end }}
   {{ with .who }}

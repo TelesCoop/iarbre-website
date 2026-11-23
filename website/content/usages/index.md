@@ -27,12 +27,12 @@ figures_note: "Calques les plus consultés : vulnérabilité à la chaleur, conf
 intro:
   picto: "pictos/dameok.png"
   title: "Des données pour aider à la décision dans les grands plans réglementaires comme le Plan Climat"
-  text: "Toute intercommunalité de plus de 20 000 habitants doit adopter un [Plan Climat Air Énergie Territorial](/actualites/pcaet-agir-localement-pour-le-climat/) (PCAET) et le faire vivre en quatre temps : diagnostic, stratégie, programme d'actions, suivi. Les calques IA·rbre (plantabilité, vulnérabilité à la chaleur, inventaire du végétal [Végéstrate](/vegestrate/)) nourrissent chacune de ces étapes, et au-delà les documents d'urbanisme, le suivi de politiques publiques et les projets des communes."
+  text: "Toute intercommunalité de plus de 20 000 habitants doit adopter un [Plan Climat Air Énergie Territorial](/actualites/pcaet-agir-localement-pour-le-climat/) (PCAET) et le faire vivre en quatre temps : diagnostic, stratégie, programme d'actions, suivi. Les calques IA·rbre (plantabilité, vulnérabilité à la chaleur, inventaire du végétal [Végéstrate](/vegestrate/), confort thermique à l'échelle de la rue, ombrage, intégrité de la biodiversité) sont utilisés à chacune de ces étapes. Elles sont également utilisées pour d'autres grands plan : Plan Nature, PLU-H, etc ainsi que pour le suivi de politiques publiques et des projets dans les communes."
 
 steps:
   - title: "Diagnostiquer"
     picto: "pictos/etape1.png"
-    text: "Comprendre où le territoire est vulnérable et où se trouve le végétal."
+    text: "Mobiliser des données à forte valeur ajoutée pour comprendre où sont les vulnérabilités."
     stories:
       - title: "Cartographier la vulnérabilité à la chaleur, de jour comme de nuit"
         themes: ["Chaleur"]
@@ -65,7 +65,7 @@ steps:
 
   - title: "Décider"
     picto: "pictos/etape2.png"
-    text: "Fixer des objectifs et des règles à partir d'un état des lieux chiffré."
+    text: "Se fixer des objectifs suite au diagnostic."
     stories:
       - title: "Concevoir une aide à la végétalisation des espaces privés"
         themes: ["Végétation"]
@@ -97,7 +97,7 @@ steps:
 
   - title: "Agir"
     picto: "pictos/etape3.png"
-    text: "Choisir où intervenir, au plus près du terrain."
+    text: "Intervenir de manière opérationnelle et concrète sur le terrain."
     stories:
       - title: "Prioriser la végétalisation des cours d'école"
         featured: true
@@ -131,7 +131,7 @@ steps:
 
   - title: "Suivre"
     picto: "pictos/etape4.png"
-    text: "Mesurer les effets des politiques dans la durée."
+    text: "Mesurer les effets des adaptations dans la durée."
     stories:
       - title: "Suivre l'évolution du végétal sur un mandat"
         themes: ["Végétation"]
