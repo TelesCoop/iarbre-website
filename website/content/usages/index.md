@@ -57,7 +57,7 @@ steps:
         themes: ["Végétation"]
         problem: "3 arbres visibles depuis chaque logement, 30 % de canopée par quartier, un parc à moins de 300 m : où en est le territoire ?"
         data: "Calque 3-30-300 avec un premier travail sur la méthodologie : qu'est-ce qu'un quartier, comment définir un parc de « qualité ». Puis un travail technique pour produire les trois indicateurs cartographiés sur toute la Métropole."
-        access: "Carte en ligne et flux SIG"
+        access: "Carte en ligne avec interface conçue pour le calque et flux SIG"
         support: "Vulgarisation de ce concept très sensible à la méthode et de ses limites. Explications sur les hypothèses que nous avons prises pour produire les données."
         who: "Villes de Lyon et de Villeurbanne, évaluation des politiques publiques"
         result: "Suivent où en est le territoire sur chacun des trois objectifs."
@@ -80,6 +80,7 @@ steps:
         themes: ["Végétation"]
         problem: "Définir à l'échelle de la métropole où et comment renforcer la place du végétal. Ce schéma directeur rentre dans la composition réglementaire du Plan Nature."
         data: "Végéstrate et calque de plantabilité : où se trouve le végétal aujourd'hui, et une information sur les zones favorables pour en ajouter."
+        access: "Flux SIG"
         support: "Mise à disposition des données. Explication des données."
         who: "UrbaLyon, agence d'urbanisme de l'aire métropolitaine lyonnaise"
         result: "S'appuie sur ces données, parmi d'autres, pour construire le schéma directeur de végétalisation."
@@ -112,7 +113,8 @@ steps:
         featured: true
         themes: ["Végétation"]
         problem: "Dans le cadre du plan Nature, la Métropole vise 30 % de canopée, soit près de 300 000 arbres à planter à l'horizon 2030. Certaines zones sont évidentes mais ne suffisent pas : il faut trouver les petits espaces auxquels on ne pense pas."
-        data: "Calque de plantabilité : un indice de plantabilité sur tout le territoire, issu du croisement de 35 jeux de données (réseaux, voirie, bâtiments, rails…)."
+        data: "Calque de plantabilité : un indice de plantabilité sur tout le territoire, issu du croisement de 35 jeux de données (réseaux, voirie, bâtiments, rails...)."
+        access: "Flux SIG pour le SIG interne, et carte en ligne avec interface conçue pour le calque pour les non-spécialistes"
         support: "Explication des données et de ce qu'il est possible de faire avec. Mise en avant des formes urbaines plus ou moins favorables. Évolution du calque en 2026 suite aux retours métiers."
         who: "Métropole de Lyon, gestion des espaces verts"
         result: "Croise le calque avec sa connaissance des réseaux et des sols pour repérer de nouveaux emplacements."
@@ -135,7 +137,7 @@ steps:
         themes: ["Végétation"]
         problem: "Comment évaluer une politique de végétalisation d'un mandat à l'autre ?"
         data: "Végéstrate : recalculé automatiquement à chaque nouvelle prise de vue aérienne, avec des scripts versionnés. Les millésimes se comparent entre eux, y compris avec les campagnes passées."
-        access: "Carte en ligne"
+        access: "Carte en ligne et flux SIG."
         support: "Explication des données et calcul des millésimes."
         who: "Métropole de Lyon"
         result: "Suit les résultats des politiques de plantation et leur adéquation avec les objectifs du PCAET."
@@ -149,6 +151,7 @@ next:
       themes: ["Chaleur"]
       problem: "Identifier des lieux souvent délaissés mais plus supportables lors des fortes chaleurs, pour y proposer des usages temporaires l'été (urbanisme transitoire)."
       data: "Calque de confort thermique"
+      access: "Flux SIG et carte en ligne avec interface conçue pour le calque pour les non-spécialistes"
       who: "Métropole de Lyon, Plan Climat (travail en cours)"
     - title: "L'eau en ville"
       themes: ["Eau"]
