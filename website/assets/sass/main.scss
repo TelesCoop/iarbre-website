@@ -3541,6 +3541,48 @@ body.drawer-open {
   margin: 0;
 }
 
+.us-card-block {
+  padding: $spacing-sm;
+  border-radius: $radius-lg;
+  border-left: 4px solid $gray-200;
+
+  &--iarbre {
+    background: $primary-50;
+    border-left-color: $primary;
+  }
+
+  &--access {
+    background: $gold-50;
+    border-left-color: $gold-500;
+  }
+}
+
+.us-card-block-title {
+  font-size: $font-sm;
+  font-weight: 700;
+  color: $darkGrey;
+  margin: 0 0 $spacing-xs;
+
+  .us-card-block--iarbre &,
+  .us-card-block--access & {
+    font-size: $font-xs;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: $primary-800;
+  }
+
+  .us-card-block--access & {
+    color: $gold-900;
+  }
+}
+
+.us-card-block-text {
+  font-size: $font-sm;
+  line-height: 1.5;
+  color: $darkGrey;
+  margin: 0;
+}
+
 .us-card-facts {
   margin: 0;
   display: grid;
