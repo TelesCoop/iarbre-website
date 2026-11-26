@@ -142,6 +142,15 @@ steps:
         who: "Métropole de Lyon"
         result: "Suit les résultats des politiques de plantation et leur adéquation avec les objectifs du PCAET."
         link: "/vegestrate/"
+      - title: "Atlas des espaces boisés sans gestionnaire"
+        themes: ["Végétation"]
+        problem: "Pour bien entretenir le végétal existant, il faut pouvoir repérer les parcelles sans gestionnaire identifié."
+        data: "Végéstrate : grâce à l'identification précise du végétal croisée avec les parcelles Métropole, le domaine public (hors Espace Naturel Sensible et zones de mesures compensatoire) et une donnée interne de gestion nous identifions ons une sous-sélection de parcelles dont le statut doit être clarifié pour mieux les entretenir."
+        access: "Flux SIG et partage direct d'un fichier SIG."
+        support: "Filtrage sur la strate d'intérêt puis croisement avec des données fournies."
+        who: "Métropole de Lyon, patrimoine végétal"
+        result: "A partir de l'atlas vont pouvoir investiguer sur cette liste de parcelles et attribuer un gestionnaire."
+        link: "/vegestrate/"
 
 next:
   title: "Ce que nous construisons avec vous"
