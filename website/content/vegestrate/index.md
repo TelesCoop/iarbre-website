@@ -18,17 +18,17 @@ intro:
   items:
     - name: "Végéstrate"
       text:
-        - "Végéstrate est une [méthode ouverte](https://github.com/TelesCoop/vegestrate) développée par TelesCoop avec le laboratoire LIRIS. Elle produit une carte de la végétation à 20 cm, classée en herbe, arbuste (1,5 à 5 m) et arbre (plus de 5 m) ou selon le modèle de hauteur."
+        - "Végéstrate est une [méthode ouverte](https://github.com/TelesCoop/vegestrate) développée par TelesCoop avec le laboratoire LIRIS. Elle produit une carte de la végétation à 20 cm, classée en herbe, arbuste (1,5 à 5 m) et arbre (plus de 5 m) ou selon le modèle de hauteur."
         - "Elle croise deux sources : le LiDAR, qui mesure la hauteur de la végétation, et l'orthophotographie, analysée par FLAIR-HUB, un modèle d'intelligence artificielle de l'IGN qui reconnaît l'herbe et complète le LiDAR, notamment pour les zones proches des bâtiments."
         - "La méthode est décrite dans un [article scientifique](https://isprs-annals.copernicus.org/articles/XII-4-W2-2026/203/2026/isprs-annals-XII-4-W2-2026-203-2026.pdf) publié dans les ISPRS Annals (Villarroya-Palau et al., 2026)."
     - name: "EVA 2023"
       text:
         - "EVA ([Espaces Végétalisés et Artificialisés](https://www.data.gouv.fr/datasets/classification-2015-des-espaces-vegetalises-et-artificialises-des-communes-de-la-metropole-de-lyon)) est l'inventaire de l'occupation du sol de la Métropole de Lyon, réalisé par la société Geofit par photo-interprétation : des opérateurs observent l'orthophotographie et dessinent à la main des zones, auxquelles ils attribuent une classe (forêt, prairie, culture, jardin, surface imperméabilisée...) et une classe de hauteur. Ils partent principalement des zones classées précédemment comme végétales et des zones où un changement a été détecté automatiquement."
-        - "Par règle de saisie, aucune zone ne fait moins de 100 m² ni moins de 3 m de large."
+        - "Par règle de saisie, aucune zone ne fait moins de 100 m² ni moins de 3 m de large."
     - name: "Le LiDAR, c'est quoi ?"
       id: lidar
       text:
-        - "Le LiDAR (Light Detection And Ranging, « détection et mesure de distance par la lumière ») est un scan 3D par laser. Ici il est embarqué dans un avion et la mesure est faite vue du ciel. Le LiDAR envoie des impulsions laser et mesure le temps que met chaque écho à revenir, ce qui donne la position de chaque point touché et donc sa hauteur vu du ciel. Sur la métropole de Lyon c'est du LiDAR THD : 30 points/m² en moyenne, pouvant atteindre 100 points/m² en zone urbaine dense."
+        - "Le LiDAR (Light Detection And Ranging, « détection et mesure de distance par la lumière ») est un scan 3D par laser. Ici il est embarqué dans un avion et la mesure est faite vue du ciel. Le LiDAR envoie des impulsions laser et mesure le temps que met chaque écho à revenir, ce qui donne la position de chaque point touché et donc sa hauteur vu du ciel. Sur la métropole de Lyon c'est du LiDAR THD : 30 points/m² en moyenne, pouvant atteindre 100 points/m² en zone urbaine dense."
         - "Végéstrate utilise le [LiDAR 2023 de la Métropole de Lyon](https://data.grandlyon.com/portail/fr/jeux-de-donnees/nuage-de-points-lidar-2023-de-la-metropole-de-lyon/info), diffusé sur data.grandlyon.com. Ce LiDAR est déjà pré-classé et permet de détecter la végétation grâce à la signature de retour : avec une grande densité de points là où il y a de la végétation des points vont traverser et rebondir au sol et se perdre alors que sur une surface lisse de toit ou de sol les rebonds seront plus réguliers."
     - name: "L'orthophotographie, c'est quoi ?"
       id: orthophotographie
@@ -42,13 +42,13 @@ figures:
   - value: "98 %"
     text: "de la surface des forêts d'EVA 2023 retrouvée boisée par Végéstrate"
   - value: "20 cm"
-    text: "la taille d'un pixel Végéstrate, quand EVA ne dessine aucune zone de moins de 100 m²"
+    text: "la taille d'un pixel Végéstrate, quand EVA ne dessine aucune zone de moins de 100 m²"
   - value: "≈ 12 h"
     text: "de calcul sur une seule machine GPU pour toute la Métropole, incluant le téléchargement du LiDAR et des orthophotographies"
 
 compare:
   title: "Voir la différence"
-  text: "Faites glisser le curseur pour passer d'EVA 2023 à Végéstrate sur cinq lieux représentatifs de 1 km². Les deux sont posés sur l'orthophotographie 2023 qui sert de base aux deux données."
+  text: "Faites glisser le curseur pour passer d'EVA 2023 à Végéstrate sur cinq lieux représentatifs de 1 km². Les deux sont posés sur l'orthophotographie 2023 qui sert de base aux deux données."
   places:
     - key: tassin
       label: "Pavillonnaire"
@@ -67,10 +67,10 @@ reasons:
   items:
     - title: "Les contours"
       image: zoom_bords
-      text: "EVA trace à la main des contours simplifiés ; Végéstrate suit chaque pixel de 20 cm. Plus de la moitié du désaccord (58 %) se trouve à moins de 2 m d'un contour EVA."
+      text: "EVA trace à la main des contours simplifiés ; Végéstrate suit chaque pixel de 20 cm. Plus de la moitié du désaccord (58 %) se trouve à moins de 2 m d'un contour EVA."
     - title: "La taille minimale"
       image: zoom_alignements
-      text: "EVA ne dessine pas de zone de moins de 100 m² : un arbre d'alignement ou un arbre isolé n'y figure pas. Végéstrate est capable de les cartographier un par un."
+      text: "EVA ne dessine pas de zone de moins de 100 m² : un arbre d'alignement ou un arbre isolé n'y figure pas. Végéstrate est capable de les cartographier un par un."
 
 balance:
   title: "Forces et limites de chaque donnée"
@@ -81,7 +81,7 @@ balance:
         - "Décrit l'usage du sol : cultures, prairies, jardins collectifs"
         - "Couvre aussi les zones sans image aérienne (camp militaire du Mont Verdun), complétées à partir de sources secondaires (OSM, IGN)"
       limits:
-        - "Aucune zone de moins de 100 m², contours simplifiés"
+        - "Aucune zone de moins de 100 m², contours simplifiés"
         - "Campagne manuelle à relancer à chaque mise à jour"
     - name: "Végéstrate"
       strengths:
@@ -91,7 +91,7 @@ balance:
         - "Méthode ouverte : code public et documenté, que chacun peut relire et ré-implémenter ailleurs"
       limits:
         - "Décrit la couverture physique et pas l'usage"
-        - "Végétation basse de moins de 1,5 m lue comme de l'herbe (seuil adaptable au besoin)"
+        - "Végétation basse de moins de 1,5 m lue comme de l'herbe (seuil adaptable au besoin)"
 
 method:
   title: "Comment nous l'avons vérifié"

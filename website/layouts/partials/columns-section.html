@@ -1,0 +1,30 @@
+{{ with . }}
+<section class="vg-section{{ if .tinted }} vg-section--tinted{{ end }}">
+  <div class="vg-container">
+    {{ with .eyebrow }}<span class="vg-eyebrow">{{ . }}</span>{{ end }}
+    <h2 class="vg-section-title">{{ .title | markdownify }}</h2>
+    {{ with .text }}<p class="vg-section-text">{{ . }}</p>{{ end }}
+    <div class="vg-balance{{ with .modifier }} vg-balance--{{ . }}{{ end }}">
+      {{ $numbered := .numbered }}
+      {{ range $i, $col := .cols }}
+      {{ $tone := $col.tone | default "plus" }}
+      {{ $sign := $col.sign | default $.sign | default "·" }}
+      <div class="vg-balance-col vg-balance-col--{{ $tone }}">
+        {{ with $numbered }}<span class="vg-eyebrow">{{ . }} {{ add $i 1 }}</span>{{ end }}
+        <h3 class="vg-balance-name">{{ $col.name }}</h3>
+        <ul class="vg-balance-list">
+          {{ range $col.items }}
+          <li class="vg-{{ $tone }}"><span class="vg-sign" aria-hidden="true">{{ $sign }}</span><span>{{ . | markdownify }}</span></li>
+          {{ end }}
+        </ul>
+      </div>
+      {{ end }}
+    </div>
+    {{ with .contact }}
+    <div class="vg-actions">
+      <a href="mailto:{{ delimit site.Params.contactEmails "," }}" class="btn btn-primary btn-lg">{{ . }}</a>
+    </div>
+    {{ end }}
+  </div>
+</section>
+{{ end }}

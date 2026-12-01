@@ -20,7 +20,7 @@ Développer des solutions basées sur les données publiques pour aider les terr
 Créer des outils d'aide à la décision pour une gestion éclairée des espaces verts et de la plantation d'arbres.
 
 ### 💧 Gestion de l'eau
-Créer des outils d'aide à la décision pour une gestion éclairée de l'eau en ville, notamment au travers de la désimperméabilisation.
+Travaux en cours sur le ruissellement et la désimperméabilisation, à construire avec les services et les territoires.
 
 ### 📊 Valoriser les données territoriales
 S'appuyer sur les données publiques pour l'élaboration de politiques publiques locales telles que le **PCAET**.
@@ -30,7 +30,9 @@ S'appuyer sur les données publiques pour l'élaboration de politiques publiques
 
 Notre approche s'appuie sur :
 
-- **L'intelligence artificielle** pour analyser et traiter de grandes quantités de données territoriales.
+- **Une IA frugale** : des statistiques avancées par défaut, l'intelligence artificielle seulement quand elle apporte une vraie valeur, en mutualisant les outils nationaux (par exemple CoSIA de l'IGN).
+- **Un dispositif ouvert** : le code en open source, la méthode expliquée, les données produites téléchargeables et la feuille de route publique.
+- **Une approche pédagogique** : des outils expliqués et des questions de recherche explicitées.
 - **La cartographie interactive** pour visualiser et explorer les potentiels de végétalisation.
 - **La co-construction** et **l'agilité** avec les acteurs territoriaux pour garantir l'adéquation aux besoins locaux.
 

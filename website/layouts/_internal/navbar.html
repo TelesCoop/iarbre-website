@@ -8,9 +8,14 @@
       <a href="https://carte.iarbre.fr" class="navbar-link navbar-link--map" target="_blank" rel="noopener noreferrer">La carte</a>
       <a href="/usages/" class="navbar-link">Usages</a>
       <a href="/vegestrate/" class="navbar-link">Végéstrate</a>
-      <a href="/actualites" class="navbar-link">Actualités</a>
-      <a href="/tutoriels" class="navbar-link">Tutoriels</a>
-      <a href="/#newsletter" class="navbar-link">Newsletter</a>
+      <details class="navbar-dropdown">
+        <summary class="navbar-link">Ressources</summary>
+        <div class="navbar-dropdown-menu">
+          <a href="/actualites" class="navbar-link">Actualités</a>
+          <a href="/tutoriels" class="navbar-link">Tutoriels</a>
+        </div>
+      </details>
+      <a href="/equipe" class="navbar-link">Qui sommes-nous</a>
     </nav>
 
     <div class="navbar-actions">
@@ -55,7 +60,7 @@
       <a href="/vegestrate/" class="navbar-drawer-link">Végéstrate</a>
       <a href="/actualites" class="navbar-drawer-link">Actualités</a>
       <a href="/tutoriels" class="navbar-drawer-link">Tutoriels</a>
-      <a href="/#newsletter" class="navbar-drawer-link">Newsletter</a>
+      <a href="/equipe" class="navbar-drawer-link">Qui sommes-nous</a>
       <a href="mailto:{{ delimit site.Params.contactEmails "," }}" class="btn btn-primary navbar-drawer-cta">
         Nous contacter
       </a>

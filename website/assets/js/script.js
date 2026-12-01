@@ -117,6 +117,16 @@
   });
 })();
 
+(function navDropdowns() {
+  const dropdowns = document.querySelectorAll(".navbar-dropdown");
+  const closeAll = (except) => dropdowns.forEach((d) => d !== except && (d.open = false));
+
+  document.addEventListener("click", (event) => closeAll(event.target.closest(".navbar-dropdown")));
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape") closeAll();
+  });
+})();
+
 (function compareSliders() {
   document.querySelectorAll("[data-compare]").forEach((root) => {
     const range = root.querySelector(".vg-compare-range");

@@ -1,6 +1,6 @@
 # IA·rbre
 
-> IA·rbre est une plateforme open source de cartographie et d'analyse de données territoriales pour adapter les villes au changement climatique. Déployée sur la Métropole de Lyon, elle indique où planter des arbres (plantabilité), quelles zones sont vulnérables à la chaleur (îlots de chaleur urbains, zones climatiques locales), où se trouve la végétation existante et comment évolue la biodiversité en ville.
+> IA·rbre est une plateforme open source de cartographie et d'analyse de données territoriales pour adapter les villes au changement climatique. Déployée sur la Métropole de Lyon, elle indique où planter des arbres (plantabilité), quelles zones sont vulnérables à la chaleur (îlots de chaleur urbains), où se trouve la végétation existante et comment évolue la biodiversité en ville. Calques disponibles : inventaire du végétal (Végéstrate), plantabilité strate haute, vulnérabilité à la chaleur, intégrité fonctionnelle de la biosphère. En cours : confort thermique et ombres à l'échelle de la rue, inventaire 3-30-300, plantabilité strate basse.
 
 Le projet est porté par un consortium lyonnais (TelesCoop, Laboratoire Érasme, LIRIS / CNRS, Métropole de Lyon) et financé par la Caisse des Dépôts dans le cadre de France 2030. Le code est publié sous licence GPLv3.
 
@@ -30,7 +30,7 @@ Le projet est porté par un consortium lyonnais (TelesCoop, Laboratoire Érasme,
 ## Projet
 
 - [À propos du projet IA·rbre](https://iarbre.fr/a-propos/): mission, objectifs, méthodologie et feuille de route
-- [L'équipe IA·rbre](https://iarbre.fr/equipe/): membres du consortium
+- [Qui sommes-nous](https://iarbre.fr/equipe/): gouvernance, consortium, financeurs et équipe
 - [Actualités](https://iarbre.fr/actualites/): toutes les publications
 
 ## Optional
